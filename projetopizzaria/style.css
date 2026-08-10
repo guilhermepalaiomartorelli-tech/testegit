@@ -1,0 +1,46 @@
+/* Configuração do fundo e do texto para todo o site */
+body {
+    background:linear-gradient(rgb(227, 38, 0), rgba(236, 230, 230, 0.975)
+    )
+     
+  }
+
+/* Deixa os textos do topo centralizados */
+.topo {
+    text-align: center;
+    padding: 20px;
+}
+
+ 
+#box {width: 300px;
+     height: 300px;
+     background: radial-gradient(white,red,black,rgb(75, 75, 75) );
+
+
+
+
+
+}
+
+
+
+/* Espaçamento do conteúdo e das opções de pizza */
+.conteudo {
+    padding: 20px;
+    text-align: center;
+}
+
+.pizza-opcao {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.preco {
+    font-weight: bold;
+}
+
+
+.direitos {
+    font-size: 12px;
+}
+
